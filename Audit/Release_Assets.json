@@ -1,0 +1,51 @@
+[
+  {
+    "asset": "02_Experimental_Data_Unique.zip",
+    "local_path": "\\\\?\\F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\GitHub_Data_Only\\Release_Assets\\02_Experimental_Data_Unique.zip",
+    "bytes": 13120297,
+    "sha256": "d1749d355ff2ce10202ab3f7e6f14ac0756cd2eabf5b6c3c56e1ce10f4c3a63f",
+    "files": 272
+  },
+  {
+    "asset": "03_Raw_and_Annotated_Videos_Unique.zip",
+    "local_path": "\\\\?\\F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\GitHub_Data_Only\\Release_Assets\\03_Raw_and_Annotated_Videos_Unique.zip",
+    "bytes": 193535594,
+    "sha256": "dd4573ee0936aaf691e78fe10dd394976f01d43999f01eff01b4be79a33a4cc3",
+    "files": 70
+  },
+  {
+    "asset": "04_FEM_Unique.zip",
+    "local_path": "\\\\?\\F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\GitHub_Data_Only\\Release_Assets\\04_FEM_Unique.zip",
+    "bytes": 1778196220,
+    "sha256": "12394f22f655c1052154df8c380616cc5abfb445c63c77bf99dd97d9bad845be",
+    "files": 3513
+  },
+  {
+    "asset": "05_Models_and_Parametric_Code_Unique.zip",
+    "local_path": "\\\\?\\F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\GitHub_Data_Only\\Release_Assets\\05_Models_and_Parametric_Code_Unique.zip",
+    "bytes": 146155463,
+    "sha256": "ef1865062849d076dd71f261d99907a7479fa63c60feab32ee86d6fad57da0b9",
+    "files": 1590
+  },
+  {
+    "asset": "Movie_S1.mp4",
+    "local_path": "F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\Videos\\Movie_S1.mp4",
+    "bytes": 42549034,
+    "sha256": "bab9c5099fcfc4d532c7a17f1db5bda991736bf08300fd88293f22c0b0673b25",
+    "files": 1
+  },
+  {
+    "asset": "Movie_S2.mp4",
+    "local_path": "F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\Videos\\Movie_S2.mp4",
+    "bytes": 30887976,
+    "sha256": "e41f1ab33aacfe65d3840c1c2a8fb52409f13883d565523f12292207b996f06c",
+    "files": 1
+  },
+  {
+    "asset": "Movie_S3.mp4",
+    "local_path": "F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\Videos\\Movie_S3.mp4",
+    "bytes": 66980599,
+    "sha256": "32a2c17057f63875cd31fb43abf0dff04bb109df7b1661bd69470bbe9080ce67",
+    "files": 1
+  }
+]

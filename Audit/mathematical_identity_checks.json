@@ -1,0 +1,93 @@
+{
+  "director_basis_integrals": {
+    "max_error": 5.551115123125783e-17,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "bending_4_2_4": {
+    "max_error": 8.881784197001252e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "geometry_jacobian_D14": {
+    "max_error": 1.4707079998288464e-09,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  "geometry_hessian_D15": {
+    "max_error": 9.087053603806794e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "enrichment_gradient_D22": {
+    "max_error": 1.0799708002884323e-10,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "enrichment_hessian_D22": {
+    "max_error": 6.756233228433217e-08,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  "Schur_completion_D35_D36": {
+    "max_error": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  "relaxed_tangent_D50": {
+    "max_error": 5.9722466971834365e-09,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  "generalized_modal_sum_D54": {
+    "max_error": 4.440892098500626e-16,
+    "tolerance": 1e-10,
+    "passed": true
+  },
+  "root_lip_identity_D47": {
+    "max_error": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "recovery_integral_D77": {
+    "max_error": 8.881784197001252e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "stage_mean_D78": {
+    "max_error": 7.771561172376096e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "Burnside_six_classes": {
+    "max_error": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "symmetry_fixed_points": [
+    16,
+    0,
+    4,
+    4
+  ],
+  "one_slit_gradient_D69": {
+    "max_error": 3.1800301107665074e-11,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "one_slit_hessian_D69": {
+    "max_error": 1.0824136031928333e-10,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "buckling_calibration_D74": {
+    "max_error": 6.102390003037694e-09,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "release_arm_calibration_D75": {
+    "max_error": 1.2095908037967895e-06,
+    "tolerance": 2e-06,
+    "passed": true
+  }
+}

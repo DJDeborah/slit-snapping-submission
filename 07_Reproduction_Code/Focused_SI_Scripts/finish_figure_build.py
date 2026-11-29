@@ -1,0 +1,12 @@
+from pathlib import Path
+p=Path(r'F:\CodexOutputs\Sequential_Snapping_SI_Focused_20261129\Code\build_focused_figures.py');s=p.read_text(encoding='utf-8-sig')
+s=s.replace('CAPP=[]','def jf(s):return next((J/"Data").glob("*_"+s))\nCAPP=[]',1)
+s=s.replace('(d) The additional saved transfer control.','(d) The shifted-slit control at y = 5 mm.')
+s=s.replace("ps=[N('SI_itineraries_resolution_corrected',[i],f'eventmap{i}',h=69,legend=False,title=['RR','RL','RR','RL'][i],fix=lbl('$w_B$ (mm)' if i<2 else '$s$ (mm)','$w_T$ (mm)')) for i in range(4)]", "ps=[N('SI_itineraries_resolution_corrected',[i],f'positionmap{i}',h=83,legend=False,title='RR' if i==2 else 'RL',fix=lbl('$s$ (mm)','$w_T$ (mm)')) for i in [2,3]]")
+s=s.replace("ff=plt.figure(figsize=(166/25.4,31/25.4))", "ff=plt.figure(figsize=(166/25.4,50/25.4))")
+s=s.replace("loc='center',ncol=4,fontsize=9);plt.close(f);ps.append(export(ff,'legend_events',166,31))", "loc='center',ncol=2,fontsize=10);plt.close(f);ps.append(export(ff,'legend_position_events',166,50))")
+s=s.replace("'(a,b) Finite-event sequences under RR and RL neck-width changes. (c,d) The corresponding lower-module-shift studies.", "'(a,b) RR and RL finite-event sequences as the lower module is shifted and the upper neck width is varied. The lower neck is fixed at 10 mm.")
+s=s.replace("layout=[(0,0,82,69),(84,0,82,69),(0,72,82,69),(84,72,82,69),(0,143,166,31)],old=[7]", "layout=[(0,0,82,83),(84,0,82,83),(0,86,166,50)],old=[7]")
+s=s.replace('stored energy of those same roots','stored energy of those same roots')
+s=s.replace('with the original model normalization. Root labels','with the source scaling 10³Π/E*. Root labels')
+p.write_text(s,encoding='utf-8')

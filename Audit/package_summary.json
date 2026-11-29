@@ -1,0 +1,13 @@
+{
+  "scope": "Videos, experimental raw data, FEM inputs/code and result tables, model and postprocessing code; no manuscript, SI, standalone derivation, figure files or ODB",
+  "selected_original_paths": 6870,
+  "unique_research_files": 5918,
+  "duplicate_files_omitted": 952,
+  "duplicate_bytes_avoided": 220283399,
+  "raw_video_files": 17,
+  "repository_files": 473,
+  "release_assets": 7,
+  "release_bytes": 2271425183,
+  "odb_files_uploaded": 0,
+  "manuscript_files_uploaded": 0
+}

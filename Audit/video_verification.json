@@ -1,0 +1,41 @@
+[
+  {
+    "movie": "S1",
+    "source": "F:\\CodexOutputs\\Sequential_Snapping_Submission_Organized_20261129\\01_Submission\\Videos\\Movie_S1.mp4",
+    "output": "F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\Videos\\Movie_S1.mp4",
+    "title": "End exchange in two-slit beams",
+    "source_sha256": "81d05f4ed66ec7577e3efc16947c8dca691b13fd8a0429db29ae9cf55050f9a3",
+    "output_sha256": "bab9c5099fcfc4d532c7a17f1db5bda991736bf08300fd88293f22c0b0673b25",
+    "bytes": 42549034,
+    "duration": "51.000000",
+    "frames_after_cover": 576,
+    "post_cover_decoded_frames_identical": true,
+    "full_decode": "passed"
+  },
+  {
+    "movie": "S2",
+    "source": "F:\\CodexOutputs\\Sequential_Snapping_Submission_Organized_20261129\\01_Submission\\Videos\\Movie_S2.mp4",
+    "output": "F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\Videos\\Movie_S2.mp4",
+    "title": "Force drops in five-slit beams",
+    "source_sha256": "6100af8dc67a8f9a5d887ddbc635b8445fd0c9ab77885ba3148df8fe24c2aba8",
+    "output_sha256": "e41f1ab33aacfe65d3840c1c2a8fb52409f13883d565523f12292207b996f06c",
+    "bytes": 30887976,
+    "duration": "33.000000",
+    "frames_after_cover": 900,
+    "post_cover_decoded_frames_identical": true,
+    "full_decode": "passed"
+  },
+  {
+    "movie": "S3",
+    "source": "F:\\CodexOutputs\\Sequential_Snapping_Submission_Organized_20261129\\01_Submission\\Videos\\Movie_S3.mp4",
+    "output": "F:\\CodexOutputs\\Slit_Snapping_Submission_20261130\\Videos\\Movie_S3.mp4",
+    "title": "Six four-slit symmetry classes",
+    "source_sha256": "795ccdfcf28a3bf416e29ba8d1acb1c5ac897a4c63e4c119e4bbfe372546cdaf",
+    "output_sha256": "32a2c17057f63875cd31fb43abf0dff04bb109df7b1661bd69470bbe9080ce67",
+    "bytes": 66980599,
+    "duration": "75.000000",
+    "frames_after_cover": 864,
+    "post_cover_decoded_frames_identical": true,
+    "full_decode": "passed"
+  }
+]
